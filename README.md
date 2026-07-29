@@ -1,16 +1,33 @@
-# ☕ Java Enterprise Architecture Showcase
+# ☕ Java Enterprise & Systems Repository
 
-[![Java 21](https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://jdk.java.net/21/)
-[![Spring Boot 3](https://img.shields.io/badge/Spring%20Boot-3.2-6DB33F?style=for-the-badge&logo=spring&logoColor=white)](https://spring.io/projects/spring-boot)
-[![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-Producer%20%26%20Consumer-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)](https://kafka.apache.org/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![License MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
-
-> Repositório oficial de projetos de Engenharia de Software Enterprise, Microserviços Event-Driven, Clean Architecture & DDD em **Java 21**.
+Projetos de engenharia de software, arquitetura de sistemas, mensageria event-driven, padrões de projeto e concorrência desenvolvidos em **Java 21**.
 
 ---
 
-## 📂 Projetos & Arquiteturas
+## 📂 Projetos
 
-### 🚀 [java-event-driven-architecture](./java-event-driven-architecture)
-Microserviço Event-Driven de Alta Performance em **Java 21**, **Spring Boot 3.2**, **Clean Architecture & DDD**, Mensageria com **Apache Kafka**, Persistência Relacional com **PostgreSQL**, Migrações com **Flyway** e **Docker Compose**.
+### 1. 🚀 [java-event-driven-architecture](./java-event-driven-architecture)
+Microserviço Event-Driven com **Spring Boot 3.2**, **Clean Architecture**, **DDD**, mensageria assíncrona via **Apache Kafka**, persistência relacional com **PostgreSQL**, migrações com **Flyway** e containerização com **Docker Compose**.
+
+### 2. 📐 [java-design-patterns-gof](./java-design-patterns-gof)
+Implementação dos padrões de projeto GoF (*Strategy*, *Observer*) focada em cenários reais de engenharia para eliminação de acoplamento e estruturas condicionais.
+
+### 3. ⚡ [java-resilience-circuitbreaker](./java-resilience-circuitbreaker)
+Arquitetura de tolerância a falhas utilizando **Resilience4j** (*Circuit Breaker*, *Retry* e *Fallback*) para prevenção de envenenamento de threads em chamadas externas.
+
+### 4. 🧵 [java-virtual-threads-concurrency](./java-virtual-threads-concurrency)
+Execução de alta concorrência e throughput com **Virtual Threads (Project Loom)** do Java 21 para benchmarks de chamadas I/O com baixo consumo de CPU e memória.
+
+### 5. 🌊 [java-reactive-microservices-webflux](./java-reactive-microservices-webflux)
+Programação reativa não-bloqueante utilizando **Project Reactor** (`Mono` e `Flux`) e **StepVerifier** para pipelines de streaming com backpressure.
+
+### 6. 🔒 [java-security-oauth2-jwt](./java-security-oauth2-jwt)
+Segurança enterprise com assinatura criptográfica HMAC-SHA256, verificação de integridade e gestão de perfis de acesso (RBAC) via **JWT**.
+
+---
+
+## ⚡ Como Rodar os Testes Gerais
+
+```bash
+mvn test
+```
